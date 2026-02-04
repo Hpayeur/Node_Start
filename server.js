@@ -1,7 +1,7 @@
 const express = require("express");
 const app = express();
 const PORT = 3000;
-const url = `http://localhost:${PORT}/ttech`;
+const url = `http://localhost:${PORT}`;
 
 app.use("/", require("./routes"));
 
