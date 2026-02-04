@@ -2,4 +2,8 @@ const awesomeFunction = (req, res) => {
   res.send("Hello World!");
 };
 
-module.exports = { awesomeFunction };
+const anotherFunction = (req, res) => {
+  res.send("Tooele Tech Is Awesome!");
+};
+
+module.exports = { awesomeFunction, anotherFunction };
